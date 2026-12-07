@@ -1,7 +1,7 @@
 {
-    "schemaVersion":  1,
-    "version":  "3.0.0",
-    "installerUrl":  "https://github.com/JooYoung112233/BeforeDusk-Releases/releases/download/tower-village-expedition-v3.0.0/TowerVillageExpedition-Setup-3.0.0.exe",
-    "sha256":  "818d34b90b838fa631fff333d3fb0693d8c2ac5b3949e2a9dfff78e0687f92db",
-    "sizeBytes":  136520593
+  "schemaVersion": 1,
+  "version": "3.0.1",
+  "installerUrl": "https://github.com/JooYoung112233/BeforeDusk-Releases/releases/download/tower-village-expedition-v3.0.1/TowerVillageExpedition-Setup-3.0.1.exe",
+  "sha256": "e6313661129e5008d8a3042435859a28c60eee09156b555a94b692514f4a1ba9",
+  "sizeBytes": 119182424
 }
